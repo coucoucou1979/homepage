@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>자이언트 플라워 설치·운영 사업</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f3f1;
+        }
+        .section-header {
+            position: relative;
+            padding-bottom: 0.5rem;
+            margin-bottom: 2rem;
+        }
+        .section-header::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 4px;
+            background-color: #ff7f50;
+            border-radius: 9999px;
+        }
+        .flower-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .bg-hero {
+            background: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)), url('https://placehold.co/1200x600/ff7f50/ffffff?text=Giant+Flowers');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header Section -->
+    <header class="bg-hero bg-cover bg-center py-20 px-4 text-center text-white">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 drop-shadow-lg">자이언트 플라워 설치·운영 사업</h1>
+        <p class="text-lg sm:text-xl md:text-2xl drop-shadow-md">태안의 아름다움을 더하는 새로운 예술, 자이언트 플라워</p>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="container mx-auto px-4 py-12 sm:py-16 md:py-20">
+        
+        <!-- 사업 개요 Section -->
+        <section id="overview" class="mb-12 sm:mb-16 md:mb-20">
+            <h2 class="section-header text-3xl sm:text-4xl font-bold text-center mb-10">사업 개요</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 text-center">
+                <div class="p-6 rounded-2xl shadow-xl bg-white flower-card transform transition-transform duration-300 hover:scale-105">
+                    <h3 class="font-semibold text-xl mb-2 text-rose-500">사업명</h3>
+                    <p class="text-gray-600">자이언트 플라워 설치·운영 사업</p>
+                </div>
+                <div class="p-6 rounded-2xl shadow-xl bg-white flower-card transform transition-transform duration-300 hover:scale-105">
+                    <h3 class="font-semibold text-xl mb-2 text-rose-500">사업 목적</h3>
+                    <p class="text-gray-600">태안군의 관광객 유입 증대 및 지역경제 활성화 기여</p>
+                </div>
+                <div class="p-6 rounded-2xl shadow-xl bg-white flower-card transform transition-transform duration-300 hover:scale-105">
+                    <h3 class="font-semibold text-xl mb-2 text-rose-500">추진 방식</h3>
+                    <p class="text-gray-600">조형물 제작, 설치, 대여 서비스 운영</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 사업 필요성 Section -->
+        <section id="necessity" class="mb-12 sm:mb-16 md:mb-20">
+            <h2 class="section-header text-3xl sm:text-4xl font-bold text-center mb-10">사업 필요성</h2>
+            <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+                <!-- Necessity Card 1 -->
+                <div class="flex items-center p-6 rounded-2xl shadow-xl bg-white flower-card">
+                    <div class="flex-shrink-0 mr-6">
+                        <img src="https://placehold.co/80x80/ff6347/ffffff?text=SNS" alt="SNS icon" class="w-16 h-16 rounded-full">
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-xl mb-2 text-red-400">관광객 유입 증대</h3>
+                        <p class="text-gray-600">포토존 효과로 SNS 홍보를 확산하여 관광객 방문을 증가시킵니다.</p>
+                    </div>
+                </div>
+                <!-- Necessity Card 2 -->
+                <div class="flex items-center p-6 rounded-2xl shadow-xl bg-white flower-card">
+                    <div class="flex-shrink-0 mr-6">
+                        <img src="https://placehold.co/80x80/ff7f50/ffffff?text=Money" alt="Money icon" class="w-16 h-16 rounded-full">
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-xl mb-2 text-orange-400">지역경제 활성화</h3>
+                        <p class="text-gray-600">축제 및 행사와 연계하여 숙박, 식음료 업계의 매출 증대를 기대합니다.</p>
+                    </div>
+                </div>
+                <!-- Necessity Card 3 -->
+                <div class="flex items-center p-6 rounded-2xl shadow-xl bg-white flower-card">
+                    <div class="flex-shrink-0 mr-6">
+                        <img src="https://placehold.co/80x80/ffa07a/ffffff?text=Team" alt="Team icon" class="w-16 h-16 rounded-full">
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-xl mb-2 text-rose-400">고용 창출</h3>
+                        <p class="text-gray-600">설치 및 운영 관리 인력 채용을 통해 지역 내 일자리를 제공합니다.</p>
+                    </div>
+                </div>
+                 <!-- Necessity Card 4 -->
+                 <div class="flex items-center p-6 rounded-2xl shadow-xl bg-white flower-card">
+                    <div class="flex-shrink-0 mr-6">
+                        <img src="https://placehold.co/80x80/ffb6c1/ffffff?text=Tulip" alt="Tulip icon" class="w-16 h-16 rounded-full">
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-xl mb-2 text-red-300">지역 관광 자원 연계</h3>
+                        <p class="text-gray-600">태안의 꽃과 바다 관광 이미지에 대형 플라워 오브제를 더합니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 사업 내용 Section -->
+        <section id="details" class="mb-12 sm:mb-16 md:mb-20 text-center">
+            <h2 class="section-header text-3xl sm:text-4xl font-bold text-center mb-10">사업 내용</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10">
+                <!-- Item 1: 제작 -->
+                <div class="flower-card p-6 rounded-2xl shadow-xl bg-white">
+                    <div class="mb-4">
+                        <img src="https://placehold.co/200x200/ff7f50/ffffff?text=Production" alt="Production icon" class="mx-auto w-full max-w-xs rounded-lg mb-2">
+                        <h3 class="font-semibold text-2xl mt-4 text-orange-500">제작</h3>
+                    </div>
+                    <ul class="text-gray-600 list-disc list-inside text-left mx-auto max-w-xs">
+                        <li>높이 2m~5m 규모</li>
+                        <li>친환경 종이, 패브릭, FRP 등 소재</li>
+                        <li>태안군 상징 디자인 반영</li>
+                    </ul>
+                </div>
+                <!-- Item 2: 설치·운영 -->
+                <div class="flower-card p-6 rounded-2xl shadow-xl bg-white">
+                    <div class="mb-4">
+                        <img src="https://placehold.co/200x200/ffa07a/ffffff?text=Operation" alt="Operation icon" class="mx-auto w-full max-w-xs rounded-lg mb-2">
+                        <h3 class="font-semibold text-2xl mt-4 text-red-500">설치·운영</h3>
+                    </div>
+                    <ul class="text-gray-600 list-disc list-inside text-left mx-auto max-w-xs">
+                        <li>태안 튤립축제장, 꽃지해수욕장 등</li>
+                        <li>축제 및 성수기 중심 운영</li>
+                        <li>상시 포토존 운영 가능</li>
+                    </ul>
+                </div>
+                <!-- Item 3: 서비스 -->
+                <div class="flower-card p-6 rounded-2xl shadow-xl bg-white">
+                    <div class="mb-4">
+                        <img src="https://placehold.co/200x200/ffb6c1/ffffff?text=Service" alt="Service icon" class="mx-auto w-full max-w-xs rounded-lg mb-2">
+                        <h3 class="font-semibold text-2xl mt-4 text-rose-500">서비스</h3>
+                    </div>
+                    <ul class="text-gray-600 list-disc list-inside text-left mx-auto max-w-xs">
+                        <li>군 행사·지역 축제 협력 설치</li>
+                        <li>기업/단체 행사 대여 서비스</li>
+                        <li>참여형 포토존 이벤트 기획</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 기대 효과 Section -->
+        <section id="effects" class="mb-12 sm:mb-16 md:mb-20">
+            <h2 class="section-header text-3xl sm:text-4xl font-bold text-center mb-10">기대 효과</h2>
+            <div class="space-y-6 sm:space-y-8">
+                <div class="flex items-start p-6 rounded-2xl shadow-xl bg-white flower-card">
+                    <div class="flex-shrink-0 text-3xl mr-6 text-red-500">&#10024;</div>
+                    <div>
+                        <h3 class="font-semibold text-xl mb-1">관광객 유치</h3>
+                        <p class="text-gray-600">포토존 효과로 MZ세대 중심 SNS 확산, 태안군 브랜드 가치 상승</p>
+                    </div>
+                </div>
+                <div class="flex items-start p-6 rounded-2xl shadow-xl bg-white flower-card">
+                    <div class="flex-shrink-0 text-3xl mr-6 text-orange-500">&#128184;</div>
+                    <div>
+                        <h3 class="font-semibold text-xl mb-1">지역 경제 기여</h3>
+                        <p class="text-gray-600">축제 방문객 증가로 숙박, 음식, 교통 분야 매출 확대</p>
+                    </div>
+                </div>
+                <div class="flex items-start p-6 rounded-2xl shadow-xl bg-white flower-card">
+                    <div class="flex-shrink-0 text-3xl mr-6 text-rose-500">&#127752;</div>
+                    <div>
+                        <h3 class="font-semibold text-xl mb-1">문화·관광 인프라 확충</h3>
+                        <p class="text-gray-600">기존 자연 관광에 문화예술 콘텐츠를 강화하여 '꽃의 도시 태안' 이미지 제고</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 text-center">
+        <p>&copy; 2025 플라워스케이프. All Rights Reserved.</p>
+        <p class="text-sm mt-2">사업 계획서 내용 기반으로 제작된 예시 웹사이트입니다.</p>
+    </footer>
+
+</body>
+</html>
